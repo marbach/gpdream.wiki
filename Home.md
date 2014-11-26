@@ -1,1 +1,1 @@
-Welcome to the gpdream wiki!
+NetworkInference.org is an open community committed to a collaborative approach to tackle one of the biggest challenges in biology today, which is to reconstruct and model the regulatory networks underlying cellular behavior in health and disease. The project provides a Commons for the network inference community where data sets, software tools, and results are freely shared. It comprises the DREAM network inference challenge, the GP-DREAM web platform, and this community wiki. 
