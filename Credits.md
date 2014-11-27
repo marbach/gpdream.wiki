@@ -1,4 +1,4 @@
-GP-DREAM is the work of a community dedicated to open and reproducible research, please acknowledge them by citing their papers.
+*GP-DREAM is the work of a community dedicated to open and reproducible research, please acknowledge contributors by [citing their papers](How to cite).*
 
 **GenePattern software & support**
 * Peter Carr
@@ -20,17 +20,21 @@ GP-DREAM is the work of a community dedicated to open and reproducible research,
     * Jeremiah Faith
     * Boris Hayete
     * Jim Costello
-  * [[Correlation]]
-    * Daniel Marbach
   * [[GENIE3]]
     * Van Anh Huynh-Thu
-
+    * Pierre Geurts
   * [[Inferelator]]
-  * [[TIGRESS]]
-* Module network inference
+    * Alex Greenfield
+    * Christoph Hafemeister
+    * Chris Poultney
+    * Aviv Madar
+    * Richard Bonneau
   * [[Merlin]]
-* Prediction integration
-  * [[ConsensusNet]]
-* Utilities
-  * [[InputUtility]]
-  * [[PR_ROC_curves]]
+    * Sushmita Roy
+    * Soyoun Kim
+    * Alireza Fotuhi Siahpirani
+  * [[TIGRESS]]
+    * Anne-Claire Haury
+    * Jean-Philippe Vert
+  * [[ConsensusNet]], [[Correlation]], [[InputUtility]], [[PR_ROC_curves]]
+    * Daniel Marbach
