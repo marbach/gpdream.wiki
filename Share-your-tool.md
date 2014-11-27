@@ -1,4 +1,4 @@
-**Join our community!**
+**Join our [community](Credits)!**
 
 Sharing your network inference tool on GP-DREAM is **easy**. It will greatly enhance your method's **usability**, **visibility** and **impact**.
 
