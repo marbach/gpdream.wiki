@@ -3,7 +3,8 @@
   * [[Getting Started]]
   * [[Using GP-DREAM]]
   * [[Local install]]
-  * [[Running modules locally]]
+  * [[Command-line usage]]
 
 * [[Modules]]
-  * [[Hello World!|How-To-Use#wiki-Hello-World]]
+  * Network inference methods
+    * [[Hello World!|How-To-Use#wiki-Hello-World]]
