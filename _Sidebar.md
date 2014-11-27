@@ -2,7 +2,7 @@
 * [[Documentation]]
   * [[Getting Started]]
   * [[Using GP-DREAM]]
-  * [[Installing GP-DREAM locally]]
+  * [[Local install]]
   * [[Running modules locally]]
 
 * [[Modules]]
