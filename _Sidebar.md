@@ -6,5 +6,17 @@
   * [[Command-line usage]]
 
 * [[Modules]]
-  * Network inference methods
-    * [[Hello World!|How-To-Use#wiki-Hello-World]]
+  * Network inference
+    * [[ANOVerence]]
+    * [[CLR]]
+    * [[Correlation]]
+    * [[GENIE3]]
+    * [[Inferelator]]
+    * [[TIGRESS]]
+  * Module network inference
+    * [[Merlin]]
+  * Prediction integration
+    * [[ConsensusNet]]
+  * Utilities
+    * [[InputUtility]]
+    * [[PR_ROC_curves]]
