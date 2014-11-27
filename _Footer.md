@@ -1,2 +1,1 @@
-**Credits**  
-[[Module contributors]] | [GenePattern](http://www.broadinstitute.org/cancer/software/genepattern/) | [The DREAM Challenges](http://dreamchallenges.org/)
+[[Credits]] | [[How to cite]] | [The DREAM Challenges](http://dreamchallenges.org/)
