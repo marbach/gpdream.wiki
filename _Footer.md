@@ -1,1 +1,1 @@
-[[Credits]] | [[How to cite]] | [The DREAM Challenges](http://dreamchallenges.org/)
+[[Credits]] | [[How to cite]]
