@@ -1,4 +1,6 @@
 * [[Home]]
+  * [[Publications]]
+
 * [[Documentation]]
   * [[Getting Started]]
   * [[Using GP-DREAM]]
