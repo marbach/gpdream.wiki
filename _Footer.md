@@ -1,2 +1,2 @@
 **[GP-DREAM web platform](http://dream.broadinstitute.org/)**
-[[Credits]] | [[How to cite]] | [[Contact]]
+[Credits](Credits) | [How to cite](Publications) | [Contact](Contact)
