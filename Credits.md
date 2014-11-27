@@ -38,3 +38,5 @@
     * Jean-Philippe Vert
   * [[ConsensusNet]], [[Correlation]], [[InputUtility]], [[PR_ROC_curves]]
     * Daniel Marbach
+
+** Funding & institutional support
