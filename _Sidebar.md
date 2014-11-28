@@ -1,4 +1,5 @@
 * [[Home]]  
+  * [[Community]]
   * [[Share your tool]]
   * [[Publications]]
 
