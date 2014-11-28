@@ -1,1 +1,1 @@
-[Credits](Credits) | [How to cite](Publications) | [Contact](Contact)
+[Credits](Community) | [How to cite](Publications) | [Contact](Contact)
