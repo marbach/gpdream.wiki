@@ -1,4 +1,4 @@
-_We kindly ask you to cite the two papers listed below when referring to GP-DREAM. In addition, it is essential to **reward the individual module contributors by citing the relevant paper for each module that you are using in your work**._
+_We kindly ask you to cite the two papers listed below when referring to GP-DREAM. In addition, it is essential to **reward the individual module contributors** by citing the paper of each module that you are using in your work._
 
 ### GP-DREAM platform
 
