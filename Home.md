@@ -7,6 +7,5 @@
 ![SIB logo](https://github.com/marbach/gpdream/blob/master/wiki/images/sib_logo.png)
 
 ![SIB logo](https://github.com/marbach/gpdream/blob/master/wiki/images/broad_logo.png) `  `
-![SIB logo](https://github.com/marbach/gpdream/blob/master/wiki/images/mit_logo.png)
-
+![SIB logo](https://github.com/marbach/gpdream/blob/master/wiki/images/mit_logo.png) `  `
 ![SIB logo](https://github.com/marbach/gpdream/blob/master/wiki/images/ibm_logo.jpg)
