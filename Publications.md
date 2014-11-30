@@ -1,5 +1,9 @@
 _We kindly ask you to cite the two papers listed below when referring to GP-DREAM. In addition, it is essential to **reward the individual module contributors** by citing the paper of each module that you are using for your work._
 
+
+***
+
+
 ## GP-DREAM project
 
 * [**Wisdom of crowds for robust gene network inference**](http://dx.doi.org/10.1038/nmeth.2016).
@@ -22,20 +26,20 @@ Marbach D, Costello JC, Küffner R, Vega NM, Prill RJ, Camacho DM, Allison KR, T
 [\[PubMed\]](http://www.ncbi.nlm.nih.gov/pubmed/17214507)
 
 **[[GENIE3]]**
-* [****](). . _[]()_, .
-[\[PubMed\]]()
+* [**Inferring regulatory networks from expression data using tree-based methods**](http://dx.plos.org/10.1371/journal.pone.0012776). Huynh-Thu VA, Irrthum A, Wehenkel L, Geurts P. _[PLoS One](http://dx.plos.org/10.1371/journal.pone.0012776)_, 5:e12776, 2010.
+[\[PubMed\]](http://www.ncbi.nlm.nih.gov/pubmed/20927193)
 
 **[[Inferelator]]**
-* [****](). . _[]()_, .
-[\[PubMed\]]()
+* [**DREAM4: Combining genetic and dynamic information to identify biological networks and dynamical models**](http://dx.plos.org/10.1371/journal.pone.0013397). Greenfield A, Madar A, Ostrer H, Bonneau R. _[PLoS One](http://dx.plos.org/10.1371/journal.pone.0013397)_, 5:e13397, 2010.
+[\[PubMed\]](http://www.ncbi.nlm.nih.gov/pubmed/21049040)
 
 **[[Merlin]]**
 * [**Integrated module and gene-specific regulatory inference implicates upstream signaling networks**](http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003252). Roy S, Lagree S, Hou Z, Thomson JA, Stewart R, Gasch AP. _[PLoS Computational Biology](http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003252)_, 9:e1003252, 2013.
 [\[PubMed\]](www.ncbi.nlm.nih.gov/pubmed/24146602)
 
 **[[TIGRESS]]**
-* [****](). . _[]()_, .
-[\[PubMed\]]()
+* [**TIGRESS: Trustful Inference of Gene REgulation using Stability Selection**](http://www.biomedcentral.com/1752-0509/6/145). Haury AC, Mordelet F, Vera-Licona P, Vert JP. _[BMC Systems Biology](http://www.biomedcentral.com/1752-0509/6/145)_, 6:145, 2012.
+[\[PubMed\]](http://www.ncbi.nlm.nih.gov/pubmed/23173819)
 
 **[[ConsensusNet]]**, **[[Correlation]]**, **[[PR_ROC_curves]]**
 * [**Wisdom of crowds for robust gene network inference**](http://dx.doi.org/10.1038/nmeth.2016).
