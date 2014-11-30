@@ -39,7 +39,5 @@ Marbach D, Costello JC, Küffner R, Vega NM, Prill RJ, Camacho DM, Allison KR, T
 
 **[[ConsensusNet]]**, **[[Correlation]]**, **[[PR_ROC_curves]]**
 * [**Wisdom of crowds for robust gene network inference**](http://dx.doi.org/10.1038/nmeth.2016).
-Marbach D, Costello JC, Küffner R, Vega NM, Prill RJ, Camacho DM, Allison KR, The DREAM5 Consortium, Kellis M, Collins JJ, Stolovitzky G. _[Nature Methods](http://dx.doi.org/10.1038/nmeth.2016)_, 9(8):796-804, 2012.  
+Marbach D, Costello JC, Küffner R, Vega NM, Prill RJ, Camacho DM, Allison KR, The DREAM5 Consortium, Kellis M, Collins JJ, Stolovitzky G. _[Nature Methods](http://dx.doi.org/10.1038/nmeth.2016)_, 9(8):796-804, 2012.
 [\[PubMed\]](http://www.ncbi.nlm.nih.gov/pubmed/22796662)
-[\[Pdf\]](http://dream.broadinstitute.org/papers/Marbach2012.pdf)
-[\[Supplement\]](http://dream.broadinstitute.org/papers/Marbach2012_SI.pdf)
