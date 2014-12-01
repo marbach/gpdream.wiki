@@ -34,6 +34,16 @@ Describe how experiment description file is used, TBD.
 * [**DREAM4: Combining genetic and dynamic information to identify biological networks and dynamical models**](http://dx.plos.org/10.1371/journal.pone.0013397). Greenfield A, Madar A, Ostrer H, Bonneau R. _[PLoS One](http://dx.plos.org/10.1371/journal.pone.0013397)_, 5:e13397, 2010.
 [\[PubMed\]](http://www.ncbi.nlm.nih.gov/pubmed/21049040)
 
+## Contributors
+
+* Alex Greenfield (1)
+* Christoph Hafemeister (1)
+* Chris Poultney (1)
+* Aviv Madar (1)
+* Richard Bonneau (1)
+
+1. Center for Genomics and Systems Biology, New York University
+
 ## Contact
 
-Alex Greenfield \<agreenfi1@gmail.com\>
+* Alex Greenfield \<agreenfi1@gmail.com\> (Contact)
