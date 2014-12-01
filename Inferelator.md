@@ -29,6 +29,9 @@ Cutoff for number of edges to be included in the output file (no cutoff: -1).
 
 Describe how experiment description file is used, TBD.
 
+## License
+See [GP-DREAM Module License](License)
+
 ## References
 
 * [**DREAM4: Combining genetic and dynamic information to identify biological networks and dynamical models**](http://dx.plos.org/10.1371/journal.pone.0013397). Greenfield A, Madar A, Ostrer H, Bonneau R. _[PLoS One](http://dx.plos.org/10.1371/journal.pone.0013397)_, 5:e13397, 2010.
@@ -40,10 +43,10 @@ Describe how experiment description file is used, TBD.
 * Christoph Hafemeister (1)
 * Chris Poultney (1)
 * Aviv Madar (1)
-* Richard Bonneau (1)
+* Richard Bonneau (1)  
 
-1. Center for Genomics and Systems Biology, New York University
+(1) Center for Genomics and Systems Biology, New York University
 
 ## Contact
 
-* Alex Greenfield \<agreenfi1@gmail.com\> (Contact)
+Alex Greenfield \<agreenfi1@gmail.com\>
