@@ -5,8 +5,7 @@
 
 * [[Documentation]]
   * [[Getting Started]]
-  * [[Using GP-DREAM]]
-  * [[Local install]]
+  * [[GP-DREAM usage]]
   * [[Command-line usage]]
   * [[License]]
 
