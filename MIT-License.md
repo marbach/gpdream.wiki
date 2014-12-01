@@ -1,8 +1,6 @@
 _Individual modules can use different licenses. **The license below exclusively applies to those modules that  name the [MIT License](http://opensource.org/licenses/MIT) on their [module documentation page](Modules)**. See [[License]] for further information._
 
-## MIT License
-
-**Synopsis from [choosealicense.com](http://choosealicense.com/licenses/):**
+**Synopsis from [choosealicense.com](http://choosealicense.com/licenses/)**
 > A permissive license that is short and to the point. It lets people do anything with your code with proper attribution and without warranty.
 
 **[The MIT License](http://opensource.org/licenses/MIT)**
