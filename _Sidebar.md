@@ -6,6 +6,7 @@
 * [[Documentation]]
   * [[Getting Started]]
   * [[GP-DREAM usage]]
+  * [[Why local is better]]
   * [[Command-line usage]]
   * [[License]]
 
