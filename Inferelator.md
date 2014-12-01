@@ -1,5 +1,3 @@
-## User guide
-
 **Synopsis**  
 
 Combines three methods using a resampling approach:
@@ -22,12 +20,30 @@ Text file with the meta information for the experiments (see [[File Formats]]). 
 Cutoff for number of edges to be included in the output file (no cutoff: -1).
 
 
-
-
-
 **Notes**  
 
 Describe how experiment description file is used, TBD.
+
+## Running Inferelator on GP-DREAM
+
+Simply [log in to GP-DREAM](http://dream.broadinstitute.org/gp/pages/login.jsf) and launch the module through the web interface (see [[Getting started]], computation is done on the Broad Institute cluster).
+
+Broad Institute cluster limits (run locally as described in the next section to avoid limits)
+  * Runtime: 30h
+  * Memory: 6GB
+
+## Command-line usage
+
+This section describes how the module can be run locally as a standalone command-line tool (no need to install GenePattern).
+
+**Requirements**: R
+
+The Inferelator module is a collection of R scripts that you can run in your favorite R environment. Here, we describe the command-line usage with Rscript.
+
+**Command**  
+`Rscript <libdir>runInf.R --path_to_scripts <libdir> --data_file <file> --reg_file <file> --meta_file <file> --num_pred <count> --inf_max_reg <max> --n_boots <n> --tau <tau> --num_processors <n>`
+
+## License
 
 ## License
 See [GP-DREAM Module License](License)
