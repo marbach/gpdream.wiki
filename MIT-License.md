@@ -8,7 +8,7 @@ The MIT License is a permissive license that is short and to the point. It lets 
 
 ***
 
-**[The MIT License](http://opensource.org/licenses/MIT)**
+**[MIT License](http://opensource.org/licenses/MIT)**
 
 Copyright (c) 2012-2014 Module contributors (listed on respective [module documentation page](Modules))
 
