@@ -8,6 +8,7 @@
   * [[Using GP-DREAM]]
   * [[Local install]]
   * [[Command-line usage]]
+  * [[License]]
 
 * [[Modules]]
   * Network inference
