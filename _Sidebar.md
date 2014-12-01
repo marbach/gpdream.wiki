@@ -9,6 +9,7 @@
   * [[Why local is better]]
   * [[Command-line usage]]
   * [[License]]
+  * [[FAQ]]
 
 * [[Modules]]
   * Network inference
