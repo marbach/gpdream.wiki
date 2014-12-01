@@ -9,7 +9,21 @@ Combines three methods using a resampling approach:
 
 **Parameters**  
 
-TBD
+* _--data \<file\>_ [required]  
+Text file with the expression data given in the same format as in the DREAM challenge (see [[File Formats]])
+
+* _--regulators \<file\>_  
+Text file with the list of regulators (see [[File Formats]]). Default: all genes are potential regulators.
+
+* _--chip_features \<file\>_  
+Text file with the meta information for the experiments (see [[File Formats]]). Default: all experiments are considered steady-state.
+
+* _--cutoff \<count\>_  
+Cutoff for number of edges to be included in the output file (no cutoff: -1).
+
+
+
+
 
 **Notes**  
 
