@@ -28,7 +28,7 @@ Describe how experiment description file is used, TBD.
 
 Simply [log in to GP-DREAM](http://dream.broadinstitute.org/gp/pages/login.jsf) and launch the module through the web interface (see [[Getting started]], computation is done on the Broad Institute cluster).
 
-Broad Institute cluster limits (run locally as described in the next section to avoid limits)
+Resource limits (run locally to avoid limits, [learn more](About resource limits))
   * Runtime: 30h
   * Memory: 6GB
 
