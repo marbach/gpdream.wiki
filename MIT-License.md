@@ -3,7 +3,7 @@ _Individual modules can use different licenses. **The license below exclusively 
 ***
 
 **Synopsis**
-> The MIT License is a permissive license that is short and to the point. It lets people do anything with your code with proper attribution and without warranty. \[[choosealicense.com](http://choosealicense.com/licenses/)\]
+The MIT License is a permissive license that is short and to the point. It lets people do anything with your code with proper attribution and without warranty. \[[choosealicense.com](http://choosealicense.com/licenses/)\]
 
 ***
 
