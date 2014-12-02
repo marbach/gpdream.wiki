@@ -5,6 +5,8 @@
 
 ## News
 
+* **Migration to GitHub is ongoing, please be patient...**  
+
 * **2014-11-27: 500+ registered users, migration to GitHub**  
   GP-DREAM passed the mark of 500 registered users this month, we celebrate the occasion by migrating all code and documentation to GitHub.
 
