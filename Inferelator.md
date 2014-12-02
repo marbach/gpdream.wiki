@@ -52,8 +52,8 @@ This section describes how the module can be run locally as a standalone command
 
 The Inferelator module is a collection of R scripts that you can run in your favorite R environment. Here, we describe the command-line usage with Rscript.
 
-**Command**  
-`Rscript <libdir>runInf.R --path_to_scripts <libdir> --data_file <file> [--reg_file <file>] [--meta_file <file>] [--num_pred <count>] [--inf_max_reg <max>] [--n_boots <n>] [--tau <tau>] [--num_processors <n>]`
+**Usage**  
+`Rscript <libdir>runInf.R --path_to_scripts <libdir> --data_file <file> [--reg_file <file>] [--meta_file <file>] [--num_pred <count>] [--inf_max_reg <max>] [--n_boots <n>] [--tau <t>] [--num_processors <n>]`
 
 Options are described above. `--path_to_scripts` gives the path to the module source directory.
 
