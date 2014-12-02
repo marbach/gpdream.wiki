@@ -1,5 +1,5 @@
 [[Description|Inferelator#wiki-Description]]  
-[[Running Inferelator on GP-DREAM|Inferelator#wiki-GP-DREAM-usage]]  
+[[GP-DREAM usage|Inferelator#wiki-GP-DREAM-usage]]  
 [[Command-line usage|Inferelator#wiki-Command-line-usage]]  
 [[License|Inferelator#wiki-License]]  
 [[How to cite|Inferelator#wiki-How-to-cite]]  
@@ -37,7 +37,7 @@ Number of processors used (runtime drops linearly). At most two processors can b
 Median-corrected z-scores (MCZ) and time-lagged CLR (tlCLR) can only be used if a `meta_file` is given that includes TF-deletion or time series experiments.
 
 <a name='GP-DREAM-usage'/>
-## Running Inferelator on GP-DREAM
+## GP-DREAM usage
 
 Simply [log in to GP-DREAM](http://dream.broadinstitute.org/gp/pages/login.jsf) and launch the module through the web interface (see [[Getting started]]).
 
