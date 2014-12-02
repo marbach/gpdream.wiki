@@ -1,9 +1,9 @@
 [[Description|Inferelator#wiki-Description]]  
-Running Inferelator on GP-DREAM  
-Command-line usage  
-License  
-How to cite  
-Contact  
+[[Running Inferelator on GP-DREAM|Inferelator#wiki-GP-DREAM-usage]]  
+[[Command-line usage|Inferelator#wiki-Command-line-usage]]  
+[[License|Inferelator#wiki-License]]  
+[[How to cite|Inferelator#wiki-How-to-cite]]  
+[[Contact|Inferelator#wiki-Contact]]  
 
 <a name='Description'/>
 ## Description
@@ -34,13 +34,14 @@ Describe how experiment description file is used, TBD.
 **Notes**  
 
 
-
+<a name='GP-DREAM-usage'/>
 ## Running Inferelator on GP-DREAM
 
 Simply [log in to GP-DREAM](http://dream.broadinstitute.org/gp/pages/login.jsf) and launch the module through the web interface (see [[Getting started]]).
 
 Additional information: [[Runtime & memory limits]]
 
+<a name='Command-line-usage'/>
 ## Command-line usage
 
 This section describes how the module can be run locally as a standalone command-line tool (no need to install GenePattern).
@@ -52,14 +53,22 @@ The Inferelator module is a collection of R scripts that you can run in your fav
 **Command**  
 `Rscript <libdir>runInf.R --path_to_scripts <libdir> --data_file <file> --reg_file <file> --meta_file <file> --num_pred <count> --inf_max_reg <max> --n_boots <n> --tau <tau> --num_processors <n>`
 
-## Credits
+<a name='License'/>
+## License
+TBD
 
-**Reference**
+<a name='How-to-cite'/>
+## How to cite
+
+Please cite the following paper when using this module for your work:
 * [**DREAM4: Combining genetic and dynamic information to identify biological networks and dynamical models**](http://dx.plos.org/10.1371/journal.pone.0013397). Greenfield A, Madar A, Ostrer H, Bonneau R. _[PLoS One](http://dx.plos.org/10.1371/journal.pone.0013397)_, 5:e13397, 2010.
 [\[PubMed\]](http://www.ncbi.nlm.nih.gov/pubmed/21049040)
 
+<a name='Contact'/>
+## Contact
+
 **Contributors**
-* Alex Greenfield (1)
+* Alex Greenfield (1,*)
 * Christoph Hafemeister (1)
 * Chris Poultney (1)
 * Aviv Madar (1)
@@ -67,7 +76,5 @@ The Inferelator module is a collection of R scripts that you can run in your fav
 
 (1) Center for Genomics and Systems Biology, New York University
 
-**Contact:** Alex Greenfield \<agreenfi1@gmail.com\>
-
-## License
-TBD
+**Contact**
+* Alex Greenfield \<agreenfi1@gmail.com\>
