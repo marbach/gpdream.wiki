@@ -1,11 +1,13 @@
-[[images/gp-dream_banner.png]]
+**GP-DREAM is a growing collection of gene network inference tools that can be transparently launched through a web interface**. The tools include best-performing methods from the [**DREAM Network Inference Challenge**](http://dreamchallenges.org/) as well as other methods contributed by the community. The GP-DREAM server is powered by [**GenePattern**](http://www.broadinstitute.org/cancer/software/genepattern/). Tools can also be used as standalone command-line applications.
 
-GP-DREAM is a growing collection of gene network inference tools that can be transparently launched through a web interface. The tools include best-performing methods from the DREAM Network Inference Challenge as well as other methods contributed by the community. The GP-DREAM server is powered by the GenePattern software. Tools can also be used as standalone command-line applications.
+* [**GP-DREAM login**](http://dream.broadinstitute.org/gp/pages/login.jsf)
 
-### Under construction!
+## News
 
-**27.11.2014** --- We're in the process of moving all the code and documentation to GitHub, please be patient and visit again soon!
+* **2014-11-27: 500+ registered users, migration to GitHub**  
+  GP-DREAM passed the mark of 500 registered users this month, we celebrate the occasion by migrating all code and documentation to GitHub.
 
+## Support
 
 ![Broad logo](https://github.com/marbach/gpdream/blob/master/wiki/images/unil_logo.png)
 ![SIB logo](https://github.com/marbach/gpdream/blob/master/wiki/images/sib_logo.png)
