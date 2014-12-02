@@ -1,6 +1,6 @@
 [[images/gp-dream_banner.png]]
 
-GP-DREAM is a growing collection of gene network inference tools that can be transparently launched through a web interface. The tools include best-performing methods from the DREAM Network Inference Challenge as well as other methods contributed by the community. All tools can be run either through the web interface on the GP-DREAM server (powered by the GenePattern software) or used as standalone command-line applications.
+GP-DREAM is a growing collection of gene network inference tools that can be transparently launched through a web interface. The tools include best-performing methods from the DREAM Network Inference Challenge as well as other methods contributed by the community. The GP-DREAM server is powered by the GenePattern software. All network inference tools can also be used as standalone command-line applications.
 
 ### Under construction!
 
