@@ -2,12 +2,11 @@
 
 * **Give it a go**: [**GP-DREAM login**](http://dream.broadinstitute.org/gp/pages/login.jsf)
 * **Learn more**: Explore the [**documentation**](Documentation), [**modules**](Modules), and [**benchmark results**](Benchmark results)
-* **Get involved**: [**Share your tool**](Share your tool) to enhance usability and impact
+* **Get involved**: [**Share your tool**](Share your tool) to enhance its usability and impact
 
 ## News
 
-* **Migration to GitHub is ongoing, please be patient...**  
-
+* **Migration to GitHub is ongoing, please be patient...**
 * **2014-11-27: 500+ registered users, migration to GitHub**  
   GP-DREAM passed the mark of 500 registered users this month, we celebrate the occasion by migrating all code and documentation to GitHub.
 
