@@ -2,6 +2,7 @@
   * [[Community]]
   * [[Share your tool]]
   * [[Publications]]
+  * [[Contact]]
 
 * [[Documentation]]
   * [[Getting Started]]
