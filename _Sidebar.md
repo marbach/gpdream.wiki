@@ -5,7 +5,8 @@
   * [[Contact]]
 
 * [[Documentation]]
-  * [[Getting Started]]
+  * [[Step-by-step guide]]
+  * [[File formats]]
   * [[GP-DREAM usage]]
   * [[Runtime & memory limits]]
   * [[Why local is better]]
