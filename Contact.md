@@ -6,4 +6,4 @@ A few things to check first:
 * Read the [module documentation](Modules)
 
 Contact
-* Daniel Marbach <daniel.marbach@gmail.com>
+* Daniel Marbach \<daniel.marbach@gmail.com\>
