@@ -1,5 +1,5 @@
 [[Description|ANOVerence#wiki-Description]]  
-[[Running ANOVerence on GP-DREAM|ANOVerence#wiki-GP-DREAM-usage]]  
+[[GP-DREAM usage|ANOVerence#wiki-GP-DREAM-usage]]  
 [[Command-line usage|ANOVerence#wiki-Command-line-usage]]  
 [[License|ANOVerence#wiki-License]]  
 [[How to cite|ANOVerence#wiki-How-to-cite]]  
