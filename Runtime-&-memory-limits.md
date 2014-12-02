@@ -25,5 +25,10 @@ Here's an overview of the resource limits and average runtime for each module. T
 | ------ |------------- | ----- | -------------:| ------------:|
 | ANOVerence | \<10min  | hour  | 1 | 1 |
 | CLR    | <2h          | week  | 24 | 1 |
+| ConsensusNet | <1min  | hour  | 1 | 1 |
 | Correlation | <1min   | hour  | 1 | 4 |
-
+| GENIE3 | <11h         | week  | 24 | 1 |
+| Inferelator | <22h    | week  | 30 | 6 |
+| Merlin | TBD         | TBD  | TBD | TBD |
+| TIGRESS | <11h         | week  | 30 | 6 |
+| GENIE3 | <14h         | week  | 24 | 1 |
