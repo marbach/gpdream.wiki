@@ -6,8 +6,10 @@
 * [[Documentation]]
   * [[Getting Started]]
   * [[GP-DREAM usage]]
+  * [[Runtime & memory limits]]
   * [[Why local is better]]
   * [[Command-line usage]]
+  * [[Programmer guide]]
   * [[License]]
   * [[FAQ]]
 
