@@ -13,7 +13,7 @@ The Inferelator pipeline combines three methods using a resampling approach:
   1. Time-lagged CLR (tlCLR), an extension of CLR (see above) to time-series data
   1. The Inferelator, which learns dynamics as well as topology using a linear ODE model constrained by Lasso
 
-**Parameters**  
+**Options**  
 
 * `data_file` [required]  
 Text file with the expression data using the DREAM Challenge format (see [[File Formats]])
@@ -34,8 +34,7 @@ Number of processors used (runtime drops linearly). At most two processors can b
 
 **Notes**  
 
-Describe how experiment description file is used, TBD.
-
+Median-corrected z-scores (MCZ) and time-lagged CLR (tlCLR) can only be used if a `meta_file` is given that includes TF-deletion or time series experiments.
 
 <a name='GP-DREAM-usage'/>
 ## Running Inferelator on GP-DREAM
@@ -54,7 +53,9 @@ This section describes how the module can be run locally as a standalone command
 The Inferelator module is a collection of R scripts that you can run in your favorite R environment. Here, we describe the command-line usage with Rscript.
 
 **Command**  
-`Rscript <libdir>runInf.R --path_to_scripts <libdir> --data_file <file> --reg_file <file> --meta_file <file> --num_pred <count> --inf_max_reg <max> --n_boots <n> --tau <tau> --num_processors <n>`
+`Rscript <libdir>runInf.R --path_to_scripts <libdir> --data_file <file> [--reg_file <file>] [--meta_file <file>] [--num_pred <count>] [--inf_max_reg <max>] [--n_boots <n>] [--tau <tau>] [--num_processors <n>]`
+
+Options are described above. `--path_to_scripts` gives the path to the module source directory.
 
 <a name='License'/>
 ## License
