@@ -17,25 +17,18 @@ The Inferelator pipeline combines three methods using a resampling approach:
 
 * `data_file` [required]  
 Text file with the expression data using the DREAM Challenge format (see [[File Formats]])
-
 * `reg_file`  
 Text file with the list of regulators (see [[File Formats]]). Default: all genes are potential regulators.
-
 * `meta_file`  
 Text file with the meta information for the experiments (see [[File Formats]]). Default: all experiments are considered steady-state.
-
 * `num_pred`  
 Cutoff for number of edges to be included in the output file (no cutoff: -1).
-
 * `inf_max_reg`  
 The maximum number of regulators for each target gene (default: either 30 or the number of regulators specified in `reg_file`, whichever is smaller)
-
 * `n_boots`  
 The number of bootstraps to perform (increase for improved performance, runtime scales linearly)
-
 * `tau`  
 The time scale in which regulatory interactions take place (default: 10; same units as in the chip_features file). A value of about one half of the average time series delta_T is reasonable. This param has no effect on steady state experiments.
-
 * `num_processors`  
 Number of processors used (runtime drops linearly). At most two processors can be used on GP-DREAM, more processors can be used when running the module locally.
 
