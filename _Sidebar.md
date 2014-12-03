@@ -7,13 +7,10 @@
 * [[Documentation]]
   * [[Step-by-step guide]]
   * [[File formats]]
-  * [[GP-DREAM usage]]
   * [[Runtime & memory limits]]
-  * [[Why local is better]]
   * [[Command-line usage]]
+  * [[Local GenePattern install]]
   * [[Programmer guide]]
-  * [[License]]
-  * [[FAQ]]
 
 * [[Modules]]
   * Network inference
@@ -32,3 +29,7 @@
     * [[PR_ROC_curves]]
 
 * [[Benchmark results]]
+
+* [[License]]
+
+* [[FAQ]]
