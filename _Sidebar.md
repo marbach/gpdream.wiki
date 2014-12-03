@@ -1,4 +1,4 @@
-* [[Home]]  
+* [[Home]]
   * [[Community]]
   * [[Share your tool]]
   * [[Publications]]
@@ -29,6 +29,5 @@
     * [[PR_ROC_curves]]
 
 * [[Benchmark results]]
-
 * [[License]]
 * [[FAQ]]
