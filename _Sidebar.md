@@ -31,5 +31,4 @@
 * [[Benchmark results]]
 
 * [[License]]
-
 * [[FAQ]]
