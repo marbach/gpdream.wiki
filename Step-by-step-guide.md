@@ -12,9 +12,9 @@ In this short tutorial, you will infer a regulatory network from an expression c
 
 <a name='Login'/>
 ## 1. Logging in to GP-DREAM
-Follow this link to [**log in to GP-DREAM**]().
+Go to the [**GP-DREAM login page**](http://dream.broadinstitute.org/gp/pages/login.jsf) and enter your username and password.
 
-As a first-time user, you have to register first by following the link _Click to register_ on the login page.
+As a first-time user, you have to register by following the link _Click to register_ on the login page.
 
 <a name='Input-data'/>
 ## 2. Preparing input data
