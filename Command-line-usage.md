@@ -2,8 +2,9 @@ GP-DREAM modules are simply command-line applications. The GenePattern platform 
 
 Here's a summary of the different options:
 
-|    | Run modules from | Computation is done on | Suitable for | Advantage
-|----| -----------------| ---------------------- | -------------| ---------
-| 1. | GP-DREAM         | Broad Institute cluster | Anyone | Easy
-| 2. | Command-line | User side | Advances users | No limits
+|    | Run modules from | Compute on | Suitable for
+|----| -----------------| ---------------------- | -------------
+| 1. | GP-DREAM         | Broad Institute cluster | Anyone
+| 2. | Command-line | User side | Advanced users | No limits
 | 3. | Local GenePattern server | User side | Advanced users | No limits
+
