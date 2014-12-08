@@ -36,7 +36,7 @@ _GP-DREAM is the work of a community dedicated to open and reproducible research
   * [[TIGRESS]]
     * Anne-Claire Haury
     * Jean-Philippe Vert
-  * [[ConsensusNet]], [[Correlation]], [[InputUtility]], [[PR_ROC_curves]]
+  * [[ConsensusNet]], [[CorrelationNet]], [[InputUtility]], [[PR_ROC_curves]]
     * Daniel Marbach
 
 **Funding & institutional support**
