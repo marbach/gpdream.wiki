@@ -1,4 +1,4 @@
-*GP-DREAM is the work of a community dedicated to open and reproducible research, please acknowledge contributors by [citing their papers](How to cite).*
+_GP-DREAM is the work of a community dedicated to open and reproducible research, please acknowledge contributors by **[citing their papers](How to cite)**._
 
 **GenePattern software & support**
 * Peter Carr
