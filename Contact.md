@@ -1,4 +1,4 @@
-**Subscribe to our email list**. We won't spam you, expect 0-3 emails per year for major announcements:
+**Subscribe to our email list**. We won't spam you, expect about one email per year for major announcements:
 * **[GP-DREAM Google group](https://groups.google.com/forum/#!forum/gpdream-announce)** (you have to sign in to subscribe) 
 
 ***
