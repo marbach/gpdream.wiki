@@ -31,7 +31,7 @@ Marbach D, Costello JC, Küffner R, Vega NM, Prill RJ, Camacho DM, Allison KR, T
 
 **[[Merlin]]**
 * [**Integrated module and gene-specific regulatory inference implicates upstream signaling networks**](http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003252). Roy S, Lagree S, Hou Z, Thomson JA, Stewart R, Gasch AP. _[PLoS Computational Biology](http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003252)_, 9:e1003252, 2013.
-[\[PubMed\]](www.ncbi.nlm.nih.gov/pubmed/24146602)
+[\[PubMed\]](http://www.ncbi.nlm.nih.gov/pubmed/24146602)
 
 **[[TIGRESS]]**
 * [**TIGRESS: Trustful Inference of Gene REgulation using Stability Selection**](http://www.biomedcentral.com/1752-0509/6/145). Haury AC, Mordelet F, Vera-Licona P, Vert JP. _[BMC Systems Biology](http://www.biomedcentral.com/1752-0509/6/145)_, 6:145, 2012.
