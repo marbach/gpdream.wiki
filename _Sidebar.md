@@ -28,7 +28,7 @@
     * [[InputUtility]]
     * [[PR_ROC_curves]]
 
-* [[DREAM Challenge]]
+* [DREAM Challenge](DREAM Network Inference Challenge)
   * [[Benchmark results]]
 
 * [[License]]
