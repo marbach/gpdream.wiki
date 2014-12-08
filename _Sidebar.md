@@ -16,7 +16,7 @@
   * Network inference
     * [[ANOVerence]]
     * [[CLR]]
-    * [[Correlation]]
+    * [[CorrelationNet]]
     * [[GENIE3]]
     * [[Inferelator]]
     * [[TIGRESS]]
