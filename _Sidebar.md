@@ -28,7 +28,9 @@
     * [[InputUtility]]
     * [[PR_ROC_curves]]
 
-* [[Benchmark results]]
+* Benchmarks
+  * [[DREAM Challenge]]
+  * [[Benchmark results]]
 
 * [[License]]
 
