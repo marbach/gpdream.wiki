@@ -12,9 +12,9 @@ MERLIN is a regulatory network inference algorithm that combines per-gene and pe
 
 **Options**  
 
-* `data` **[required]**  
+* `d` **[required]**  
 Text file with the expression data using the DREAM Challenge format (see [[File Formats]])
-* `reg`:  Text file with the list of regulators (see [[File Formats]]). Default: all genes are potential regulators.
+* `l`:  Text file with the list of regulators (see [[File Formats]]). Default: all genes are potential regulators.
 * `c`: Text file that specifies the initial module assignments. Default: performs a random partitioning of genes into max[squareroot(n/2),30] clusters, where n is the number of genes in the data. That is the default option
 will have no more than 30 initial clusters.
 * `h`: hierarchical clustering threshold (default 0.6)
@@ -43,7 +43,7 @@ This section describes how the module can be run locally as a standalone command
 Merlin is a C++ tool, which can be downloaded from the [repository](https://github.com/marbach/gpdream/tree/master/modules/Merlin/src) and compiled on a linux machine.
 
 **Command**  
-`./merlin --data example/net1_expression.txt -c example/clusterassign.txt -o ./ --reg example/net1_transcription_factors.tsv -v 1 -h 0.6 -k 300 -p 5 -r 4`
+`./merlin -d example/net1_expression.txt -c example/clusterassign.txt -o ./ -l example/net1_transcription_factors.tsv -v 1 -h 0.6 -k 300 -p 5 -r 4`
 
 Options are described above.
 
