@@ -21,8 +21,8 @@ will have no more than 30 initial clusters.
 * `p`: parameter for sparsity (default -5)
 * `r`: parameter for module prior (default 4)
 * `k`: max number of regulators that a gene can have (default 300)
-* `o`: name of output directory that must exist before running the program
-* `v`: number of folds for cross validation
+* `o` **[required]** : name of output directory that must exist before running the program
+* `v` **[required]** : number of folds for cross validation (default 1)
 
 **Notes**  
 You don't need to set parameters that have default values or you can change the default value by setting different values.
