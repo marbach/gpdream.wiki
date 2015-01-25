@@ -15,14 +15,14 @@ MERLIN is a regulatory network inference algorithm that combines per-gene and pe
 * `data` **[required]**  
 Text file with the expression data using the DREAM Challenge format (see [[File Formats]])
 * `reg`:  Text file with the list of regulators (see [[File Formats]]). Default: all genes are potential regulators.
-* c: Text file that specifies the initial module assignments. Default: performs a random partitioning of genes into max[squareroot(n/2),30] clusters, where n is the number of genes in the data. That is the default option
+* `c`: Text file that specifies the initial module assignments. Default: performs a random partitioning of genes into max[squareroot(n/2),30] clusters, where n is the number of genes in the data. That is the default option
 will have no more than 30 initial clusters.
-* h: hierarchical clustering threshold (default 0.6)
-* p: parameter for sparsity (default -5)
-* r: parameter for module prior (default 4)
-* k: max number of regulators that a gene can have (default 300)
-* o: name of output directory that must exist before running the program
-* v: number of folds for cross validation
+* `h`: hierarchical clustering threshold (default 0.6)
+* `p`: parameter for sparsity (default -5)
+* `r`: parameter for module prior (default 4)
+* `k`: max number of regulators that a gene can have (default 300)
+* `o`: name of output directory that must exist before running the program
+* `v`: number of folds for cross validation
 
 **Notes**  
 You don't need to set parameters that have default values or you can change the default value by setting different values.
