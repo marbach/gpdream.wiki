@@ -40,7 +40,7 @@ Additional information: [[Runtime & memory limits]]
 
 This section describes how the module can be run locally as a standalone command-line tool (no need to install GenePattern).
 
-Merlin is a C++ tool, which can be downloaded from the [[repository|Merlin#Compilation]] and compiled on a linux machine.
+Merlin is a C++ tool, which can be downloaded from the [repository](https://github.com/marbach/gpdream/tree/master/modules/Merlin/src) and compiled on a linux machine.
 
 **Command**  
 `./merlin --data example/net1_expression.txt -c example/clusterassign.txt -o ./ --reg example/net1_transcription_factors.tsv -v 1 -h 0.6 -k 300 -p 5 -r 4`
@@ -49,7 +49,7 @@ Options are described above.
 
 **Compilation**  
 
-Source code added to the [repository](https://github.com/marbach/gpdream/tree/master/modules/Merlin/src) 
+Source code added to the [repository](https://github.com/marbach/gpdream/tree/master/modules/Merlin/src). 
 To compile the code, type `make` in the source directory.
 
 <a name='License'/>
