@@ -11,5 +11,3 @@ Here's a summary of the different options:
 Running modules from GP-DREAM is described in the [[Step-by-step guide]]. Installing a local GenePattern server is described in the [next section](Local GenePattern install).
 
 How to run modules from the command-line is described in the [Module documentation](Modules) pages. Depending on your system and the module, this can be straightforward or involve installation of additional software and libraries.
-
-The advantage of GenePattern is that we can add modules using different  
